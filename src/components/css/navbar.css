@@ -1,0 +1,83 @@
+/* Navbar */
+.navComponent {
+  position: fixed;       /* stays on top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;         /* ensures it's above content */
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+
+  background-image: url('C:\portfolio\portfolio\public\galaxyBackground.jpg'); 
+  background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Projects page */
+.projects-page {
+  padding: 6rem 2rem 4rem; /* add top padding to clear navbar height */
+  min-height: 100vh;
+  background: #0d0d1a;
+  color: #ffffff;
+  text-align: center;
+}
+
+
+/* Brand / Logo */
+nav h1 {
+  font-size: 3rem;
+  margin: 5px; 
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+nav h1:hover {
+  color: #61dafb;
+  text-shadow: 
+    2px 2px 5px rgba(0, 0, 0, 0.7), 
+    0 0 10px #433cff,              
+    0 0 20px #a961fb;                 
+}
+
+/* Links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin-left: auto; /* push links to right */
+  padding: 0;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block; 
+  transition: color 0.2s ease, transform 0.3s ease; 
+}
+
+nav ul li a:hover {
+  color: #61dafb; 
+  transform: translateY(-4px); 
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 600px) {
+  .navComponent {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  nav ul {
+    flex-direction: row;
+    gap: 2.5rem;
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+}

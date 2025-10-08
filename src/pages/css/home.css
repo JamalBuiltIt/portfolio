@@ -1,0 +1,99 @@
+/* src/pages/css/home.css */
+
+/* Reset default margins and prevent horizontal scroll */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home {
+  font-family: Arial, sans-serif;
+  color: #fff;
+  min-height: 100vh;       /* full viewport height */
+  width: 100vw;             /* full viewport width */
+  overflow-x: hidden;       /* prevent horizontal scroll */
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at top, #0a0a0a, #000000); /* subtle galaxy look */
+}
+
+/* Hero Section */
+.hero {
+  flex: 1;                  /* occupy full height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;       /* space around content */
+  background: url('C:\portfolio\portfolio\public\galaxyBackground.jpg') center/cover no-repeat; /* optional galaxy background */
+}
+
+/* Hero text */
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.hero h1:hover {
+  color: #61dafb;
+  text-shadow:
+    0 0 5px #61dafb,
+    0 0 10px #61dafb,
+    0 0 20px #61dafb;
+  transform: translateY(-5px);
+}
+
+/* Hero description */
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+/* Button */
+.btn {
+  background-color: #61dafb;
+  color: #000;
+  text-decoration: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #4db0e0;
+  transform: translateY(-3px);
+}
+
+/* Prevent page from vertical scroll if content fits */
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .btn {
+    padding: 0.5rem 1rem;
+  }
+}

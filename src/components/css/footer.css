@@ -1,0 +1,35 @@
+.site-footer {
+  margin-top: auto;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+
+  background-image: url('C:\portfolio\portfolio\public\galaxyBackground.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  z-index: 10;
+
+  box-sizing: border-box;
+  margin: 0;
+
+  /* Fade in/out */
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.site-footer.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.site-footer a {
+  text-decoration: none;
+  color: white;
+  margin: 1rem;
+}
