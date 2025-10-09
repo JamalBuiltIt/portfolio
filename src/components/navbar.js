@@ -3,7 +3,7 @@ import "./css/navbar.css";
 
 export default function Navbar() {
     return(
-      <nav className = "navComponent">
+      <nav className = "navComponent" style = {{backgroundImage: `url(${process.env.PUBLIC_URL}/galaxyBackground.jpg)`,}}>
         <h1>Web Portfolio</h1>
         <ul>
            <li><Link to = "/">Home</Link></li> 
