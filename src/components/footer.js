@@ -22,7 +22,7 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer ref={footerRef} className="site-footer">
+    <footer ref={footerRef} className="site-footer" style = {{backgroundImage: `url(${process.env.PUBLIC_URL}/galaxyBackground.jpg)`,}}>
       <p>© {new Date().getFullYear()} Jamal Parker. All Rights Reserved.</p>
       <div className="footer-links">
         <a href="https://github.com/JamalBuiltIt" target="_blank" rel="noreferrer">
