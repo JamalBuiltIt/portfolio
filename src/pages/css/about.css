@@ -1,7 +1,11 @@
+/* src/pages/css/about.css */
+
+/* Set HTML background */
 html {
     background-color: #ffffff75;
 }
 
+/* Page container */
 .about-page {
   position: absolute;
   width: 100%;
@@ -12,30 +16,24 @@ html {
   top: 8%;
 }
 
+/* Headings */
 .bio h1, .contact h1, .reviews h1 {
   color: #000000;
-  font-size: 2.0rem;
-  font-family: 'bootStrap';
+  font-size: 2rem;
+  font-family: 'Modern', Arial, sans-serif; /* Use Modern font from public folder */
   margin-bottom: 1.5rem;
   margin-top: 1rem;
 }
-/* font-face #1 */
-@font-face {
-    font-family: 'bootStrap';
-    src: url('C:\portfolio\portfolio\public\modern.ttf');
-    font-weight: normal;
-    font-style: normal;
-}
 
+/* Paragraphs */
 .bio p {
-    font-size: .8rem;
-    line-height: 1.6;
-    margin-bottom: 2rem;
-    margin-top: -3%;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  margin-top: -3%;
 }
 
-
-
+/* Reviews Section */
 .reviews {
   max-width: 50%;
   display: flex;
@@ -44,19 +42,18 @@ html {
   margin-bottom: 2rem;
 }
 
-.reviews select, .reviews textarea {
+.reviews select,
+.reviews textarea {
   max-width: 18.9rem;
   width: 100%;
   padding: 0.5rem;
   border-radius: 5px;
   border: none;
   font-size: 1rem;
-
 }
 
 .reviews select {
-  border: solid;
-  border-width: 1px;
+  border: solid 1px;
   margin-top: 4%;
   transition: box-shadow 1s cubic-bezier(0, 0.3, 0.5, 1);
 }
@@ -66,10 +63,10 @@ html {
   transition: box-shadow 1s ease-in-out;
 }
 
-
+/* Resume Header */
 .resume-header {
   font-family: "Georgia", "Times New Roman", serif;
-  font-size: 2.0rem;
+  font-size: 2rem;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -81,20 +78,19 @@ html {
   margin-bottom: 1rem;
 }
 
-
+/* Experience Container */
 .experience-container {
-   font-size: 1.5rem;
-    margin-top: 2rem ;
-    color: #3a74bc;
-    text-transform: uppercase;
-    border-bottom: solid;
-    border-width: 1px;
-    max-width: 22rem;
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: #3a74bc;
+  text-transform: uppercase;
+  border-bottom: 1px solid;
+  max-width: 22rem;
 }
 
+/* Resume Experience List */
 .resume-experience {
   margin-top: 1rem;
   list-style-type: disc;
   padding-left: 1.5rem;
 }
-
