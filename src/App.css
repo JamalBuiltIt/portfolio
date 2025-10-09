@@ -1,3 +1,35 @@
+/* App.css */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1; /* this makes Routes container take all remaining space */
+  display: flex;
+  flex-direction: column;
+}
+
+.about-page {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  flex-grow: 1; /* ensures About page fills the vertical space */
+  align-items: flex-start; /* keeps content from stretching vertically */
+}
+
+footer {
+  margin-top: auto; /* pushes it to bottom */
+}
+
+
 .App {
   text-align: center;
 }
