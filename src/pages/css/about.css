@@ -95,5 +95,5 @@ html {
 }
 
 .profile-picture{
-  width: clamp(13rem, 30%, 16rem);
+  width: clamp(10rem, 30%, 16rem);
 }
