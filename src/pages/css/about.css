@@ -93,3 +93,7 @@ html {
   list-style-type: disc;
   padding-left: 1.5rem;
 }
+
+.profile-picture{
+  width: clamp(13rem, 30%, 16rem);
+}
