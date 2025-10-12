@@ -1,9 +1,6 @@
-import React, { useState } from "react";
 import "./css/about.css";
 
 export default function About() {
-  const [rating, setRating] = useState(0);
-
   return (
     <div
       className="about-page"
@@ -28,16 +25,23 @@ export default function About() {
           textAlign: "justify",
         }}
       >
-        <div className="experience-container" style={{ fontSize: "1.5rem", fontWeight: "bold", marginBottom: "1rem" }}>
+        <div
+          className="experience-container"
+          style={{ fontSize: "1rem", fontWeight: "bold", marginBottom: "1rem" }}
+        >
           Education
         </div>
+
         <p style={{ marginBottom: "2rem" }}>
           <strong>Bethune-Cookman University</strong>, Daytona Beach, FL —{" "}
           <em>B.S. Computer Information Systems</em> <br />
           <span style={{ fontSize: ".9rem" }}>Aug 2019 - May 2024</span>
         </p>
 
-        <div className="experience-container" style={{ fontSize: "1.5rem", fontWeight: "bold", marginBottom: "1rem" }}>
+        <div
+          className="experience-container"
+          style={{ fontSize: "1rem", fontWeight: "bold", marginBottom: "1rem" }}
+        >
           Skills
         </div>
 
@@ -65,64 +69,42 @@ export default function About() {
             paddingTop: "1.5rem",
           }}
         >
-          <h2 style={{ marginBottom: "1rem" }}>Leave a Rate!</h2>
-          <label>
-            Rating:
-            <select
-              value={rating}
-              onChange={(e) => setRating(parseInt(e.target.value))}
-              style={{
-                marginLeft: "0.5rem",
-                padding: "0.3rem",
-                borderRadius: "5px",
-              }}
-            >
-              <option value={0}>Select</option>
-              <option value={1}>1 ⭐</option>
-              <option value={2}>2 ⭐⭐</option>
-              <option value={3}>3 ⭐⭐⭐</option>
-              <option value={4}>4 ⭐⭐⭐⭐</option>
-              <option value={5}>5 ⭐⭐⭐⭐⭐</option>
-            </select>
-          </label>
-          <p style={{ marginTop: "0.5rem" }}>
-            Your Rating: {rating > 0 ? `${rating} ⭐` : "No rating yet"}
-          </p>
+          {/* Placeholder for future testimonials or feedback */}
         </section>
       </div>
 
-    {/* RIGHT COLUMN */}
-<div
-  className="right-column"
-  style={{
-    flex: 1,
-    maxWidth: "48%",
-    fontFamily: "'Georgia', serif",
-    textAlign: "justify",
-  }}
->
-  <img
-    class="profile-picture"
-    src="/profilePicture.png"
-    alt="Profile"
-    style={{
-      maxWidth: "15rem",    // original max size
-      height: "auto",       // maintain aspect ratio
-      objectFit: "cover",
-      borderRadius: "10px",
-      boxShadow: "0 4px 15px rgba(0, 0, 0, 0.3)",
-      display: "block",
-      margin: "5rem auto 2rem auto", // top 5rem, bottom 2rem
-    }}
-  />
-
+      {/* RIGHT COLUMN */}
+      <div
+        className="right-column"
+        style={{
+          flex: 1,
+          maxWidth: "48%",
+          fontFamily: "'Georgia', serif",
+          textAlign: "justify",
+        }}
+      >
+        <img
+          className="profile-picture"
+          src="/profilePicture.png"
+          alt="Profile"
+          style={{
+            maxWidth: "15rem",
+            height: "auto",
+            objectFit: "cover",
+            borderRadius: "10px",
+            boxShadow: "0 4px 15px rgba(0, 0, 0, 0.3)",
+            display: "block",
+            margin: "5rem auto 2rem auto",
+          }}
+        />
 
         <div
           className="experience-container"
-          style={{ fontSize: "1.5rem", fontWeight: "bold", marginBottom: "1rem" }}
+          style={{ fontSize: "1rem", fontWeight: "bold", marginBottom: "1rem" }}
         >
           Professional Summary
         </div>
+
         <p style={{ marginBottom: "2rem" }}>
           Motivated and detail-oriented <strong>Junior React Developer</strong>{" "}
           with a <strong>B.S. in Computer Information Systems</strong> from
@@ -136,10 +118,11 @@ export default function About() {
 
         <div
           className="experience-container"
-          style={{ fontSize: "1.5rem", fontWeight: "bold", marginBottom: "1rem" }}
+          style={{ fontSize: "1rem", fontWeight: "bold", marginBottom: "1rem" }}
         >
           Technical Tools
         </div>
+
         <ul
           style={{
             listStyleType: "square",
@@ -147,18 +130,18 @@ export default function About() {
             marginBottom: "2rem",
           }}
         >
-            <li>React.js, Node.js, Express.js</li>
-            <li>Firebase, MongoDB, PostgreSQL</li>
-            <li>Vite, Webpack, Babel</li>
-            <li>Git, GitHub, GitLab</li>
-            <li>VS Code, npm/yarn</li>
-            <li>Figma, Adobe XD, Canva</li>
-            <li>REST & GraphQL APIs</li>
-            <li>Redux, Zustand, Context API</li>
-            <li>Axios, Fetch, JSON</li>
-            <li>Jest, React Testing Library</li>
-            <li>Netlify, Vercel, Render</li>
-            <li>Chrome DevTools, Postman</li>
+          <li>React.js, Node.js, Express.js</li>
+          <li>Firebase, MongoDB, PostgreSQL</li>
+          <li>Vite, Webpack, Babel</li>
+          <li>Git, GitHub, GitLab</li>
+          <li>VS Code, npm/yarn</li>
+          <li>Figma, Adobe XD, Canva</li>
+          <li>REST & GraphQL APIs</li>
+          <li>Redux, Zustand, Context API</li>
+          <li>Axios, Fetch, JSON</li>
+          <li>Jest, React Testing Library</li>
+          <li>Netlify, Vercel, Render</li>
+          <li>Chrome DevTools, Postman</li>
         </ul>
       </div>
     </div>

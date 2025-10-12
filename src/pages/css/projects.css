@@ -17,7 +17,7 @@
     2px 2px 8px rgba(0, 0, 0, 0.7),
     0 0 15px #433cff,
     0 0 25px #a961fb;
-  animation: fadeInDown 1s ease forwards;
+  animation: fadeInDown 2s ease forwards;
 }
 
 /* --- Grid layout --- */
@@ -37,7 +37,7 @@
   box-shadow: 
     0 0 10px rgba(97, 218, 251, 0.3),
     0 0 20px rgba(169, 97, 251, 0.3);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 1.3s ease;
   animation: fadeInUp 1s ease forwards;
 
   display: flex;
