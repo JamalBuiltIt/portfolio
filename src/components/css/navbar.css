@@ -3,8 +3,7 @@
   position: fixed;       /* stays on top */
   top: 0;
   left: 0;
-  width: 100%;
-  z-index: 1;         /* ensures it's above content */
+  width: 98vw;
   display: flex;
   align-items: center;
   padding: 1rem 2rem;

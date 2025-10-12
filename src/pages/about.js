@@ -1,8 +1,9 @@
 import "./css/about.css";
+import { motion } from "framer-motion"; // import motion
 
 export default function About() {
   return (
-    <div
+    <motion.div
       className="about-page"
       style={{
         display: "flex",
@@ -13,6 +14,9 @@ export default function About() {
         lineHeight: "1.8",
         backgroundColor: "rgba(255, 255, 255, 0.02)",
       }}
+      initial={{ opacity: 0, y: 20 }} // start hidden and slightly below
+      animate={{ opacity: 1, y: 0 }} // animate to visible and final position
+      transition={{ duration: 1, ease: "easeOut" }} // duration and easing
     >
       {/* LEFT COLUMN */}
       <div
@@ -83,7 +87,7 @@ export default function About() {
           textAlign: "justify",
         }}
       >
-        <img
+        <motion.img
           className="profile-picture"
           src="/profilePicture.png"
           alt="Profile"
@@ -96,6 +100,9 @@ export default function About() {
             display: "block",
             margin: "5rem auto 2rem auto",
           }}
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.2, ease: "easeOut" }}
         />
 
         <div
@@ -144,6 +151,6 @@ export default function About() {
           <li>Chrome DevTools, Postman</li>
         </ul>
       </div>
-    </div>
+    </motion.div>
   );
 }

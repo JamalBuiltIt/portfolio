@@ -31,19 +31,68 @@
 
 /* Hero text */
 .hero h1 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-  transition: color 0.3s ease, transform 0.3s ease;
+  position: relative;
+  display: inline-block;
   cursor: pointer;
+  font-size: 3rem;
+  color: #fff;
 }
 
-.hero h1:hover {
-  color: #61dafb;
-  text-shadow:
-    0 0 5px #61dafb,
-    0 0 10px #61dafb,
-    0 0 20px #61dafb;
-  transform: translateY(-5px);
+/* Tooltip box (hidden by default) */
+.hero h1::after {
+  content: "A creative developer passionate about UI animations and interactive design!";
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px) scale(0.8);
+  opacity: 0;
+  background: rgba(0, 0, 0, 0.523);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  width: 250px;        /* controls the box width */
+  text-align: center;
+  font-size: 0.9rem;
+  white-space: normal;  /* allow text to wrap */
+  line-height: 1.5;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Keyframes for hover-in tooltip */
+@keyframes slideFadeIn {
+  0% {
+    transform: translateX(-50%) translateY(10px) scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(-50%) translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Keyframes for hover-out tooltip */
+@keyframes slideFadeOut {
+  0% {
+    transform: translateX(-50%) translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-50%) translateY(10px) scale(0.8);
+    opacity: 0;
+  }
+}
+
+/* Hover effect: tooltip appears smoothly */
+.hero h1:hover::after {
+  opacity: 1;
+  animation: slideFadeIn 0.4s forwards;
+}
+
+/* Optionally reset tooltip when hover ends using hover-out animation */
+.hero h1::after {
+  /* Ensures smooth reset when hover ends */
+  animation: slideFadeOut 0.3s forwards;
 }
 
 /* Hero description */

@@ -2,7 +2,7 @@
 
 /* Set HTML background */
 html {
-    background-color: #ffffff75;
+    background-color: #000000;
 }
 
 /* Page container */
@@ -10,16 +10,16 @@ html {
   width: 100%;
   margin: 2rem auto;
   padding: 0 1rem;
-  color: #000000;
-  font-family: Arial, sans-serif;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
   top: 8%;
 }
 
 /* Headings */
 .bio h1, .contact h1, .reviews h1 {
-  color: #000000;
+  color: #ffffff;
   font-size: 2rem;
-  font-family: 'Modern', Arial, sans-serif; /* Use Modern font from public folder */
+  font-family: "Poppins", sans-serif;
   margin-bottom: 1.5rem;
   margin-top: 1rem;
 }
@@ -64,7 +64,7 @@ html {
 
 /* Resume Header */
 .resume-header {
-  font-family: "Georgia", "Times New Roman", serif;
+  font-family: "Poppins", sans-serif;
   font-size: 2rem;
   font-weight: 700;
   letter-spacing: 1px;
@@ -81,10 +81,11 @@ html {
 .experience-container {
   font-size: 1.5rem;
   margin-top: 2rem;
-  color: #3a74bc;
+  color: #61dafb;
   text-transform: uppercase;
   border-bottom: 1px solid;
   max-width: 22rem;
+  font-family: "Poppins", sans-serif;
 }
 
 /* Resume Experience List */
